@@ -9,3 +9,5 @@ Abra a pasta como projeto Java na IDE e execute [Principal.java](src/br/com/alur
 ## Escopo e aprendizado
 
 Feito para praticar herança, encapsulamento e polimorfismo. Não é um player, não toca arquivos e não acessa plataformas de streaming.
+
+A execução de exemplo classifica os dois tipos de áudio; a música aparece duas vezes porque o programa chama o método de inclusão três vezes (duas para o mesmo objeto).
